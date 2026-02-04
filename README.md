@@ -64,7 +64,7 @@ Website berbasis ReactJS dengan Vite untuk brand parfum "SunLune Parfumes" yang 
 
 ## WhatsApp Integration
 
-CTA button mengarah ke WhatsApp dengan nomor **087778086123** dan pesan yang sudah di-prefill sesuai dengan produk yang dipilih.
+CTA button mengarah ke WhatsApp dan pesan yang sudah di-prefill sesuai dengan produk yang dipilih.
 
 ## Browser Support
 
@@ -83,4 +83,4 @@ Website ini mendukung browser modern termasuk:
 
 ---
 
-**SunLune Parfumes** - Parfum Premium untuk Pria Berkarakter
+**SunLune Parfumes** - Temukan Signature Scent yang Bercerita Tentang Dirimu
