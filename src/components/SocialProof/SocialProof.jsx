@@ -34,7 +34,7 @@ const SocialProof = () => {
     {
       icon: faUsers,
       number: "5000+",
-      label: "Wanita percaya SunLune Pafumes"
+      label: "Wanita percaya SunLune Parfumes"
     },
     {
       icon: faStar,
@@ -62,7 +62,7 @@ const SocialProof = () => {
             percaya kata kami.
           </h2>
           <p className="section-subtitle">
-            Ini pengalaman nyata dari wanita-wanita yang telah menjadikan SOLUNE
+            Ini pengalaman nyata dari wanita-wanita yang telah menjadikan SunLune Parfumes
             sebagai bagian dari identitas mereka.
           </p>
         </div>

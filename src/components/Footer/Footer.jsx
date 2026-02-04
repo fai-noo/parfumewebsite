@@ -30,7 +30,7 @@ const Footer = () => {
               <span className="brand-name">SunLune Parfumes</span>
             </div>
             <p className="brand-description">
-              Kami percaya wewangian adalah suara hati yang tak terucap. SUNLUNE
+              Kami percaya wewangian adalah suara hati yang tak terucap. SunLune
               hadir untuk merayakan setiap lapisan kepribadian wanita modern
               yang unik dan otentik.
             </p>
@@ -114,7 +114,7 @@ const Footer = () => {
             </div>
 
             <div className="footer-section">
-              <h4>sulune</h4>
+              <h4>SunLune</h4>
               <div className="contact-info">
                 <div className="contact-item">
                   <FontAwesomeIcon icon={faPhone} className="contact-icon" />
@@ -138,7 +138,7 @@ const Footer = () => {
 
         <div className="footer-bottom">
           <div className="footer-bottom-content">
-            <p>&copy; {currentYear} SunLune Parfume. Semua hak dilindungi.</p>
+            <p>&copy; {currentYear} SunLune Parfumes. Semua hak dilindungi.</p>
             <div className="footer-bottom-links">
               <a href="#">Kebijakan Privasi</a>
               <span>•</span>

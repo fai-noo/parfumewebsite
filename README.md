@@ -1,6 +1,6 @@
-# Men Parfume - Landing Page
+# SunLune Parfumes - Landing Page
 
-Website berbasis ReactJS dengan Vite untuk brand parfum "Men Parfume" yang menggunakan teknik AIDA copywriting dan terintegrasi dengan Contentful CMS.
+Website berbasis ReactJS dengan Vite untuk brand parfum "SunLune Parfumes" yang menggunakan teknik AIDA copywriting dan terintegrasi dengan Contentful CMS.
 
 ## Fitur Utama
 
@@ -24,7 +24,7 @@ Website berbasis ReactJS dengan Vite untuk brand parfum "Men Parfume" yang mengg
 ## Struktur Halaman
 
 1. **Hero Section** - Perkenalan brand dengan visual menarik
-2. **Why Section** - Alasan memilih Men Parfume
+2. **Why Section** - Alasan memilih SunLune Parfumes
 3. **Product List** - Katalog produk dari Contentful
 4. **CTA Section** - Call-to-action utama untuk WhatsApp
 5. **Social Proof** - Testimonial dan statistik kepercayaan
@@ -83,4 +83,4 @@ Website ini mendukung browser modern termasuk:
 
 ---
 
-**Men Parfume** - Parfum Premium untuk Pria Berkarakter
+**SunLune Parfumes** - Parfum Premium untuk Pria Berkarakter

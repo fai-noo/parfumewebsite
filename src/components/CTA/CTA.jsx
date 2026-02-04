@@ -7,7 +7,7 @@ import { faWhatsapp as faWhatsappBrand } from '@fortawesome/free-brands-svg-icon
 import './CTA.css';
 
 const CTA = () => {
-  const whatsappMessage = `Halo SunLune Parfume! Saya tertarik untuk mengetahui lebih lanjut tentang koleksi parfum premium Anda. Bisakah Anda memberikan rekomendasi yang sesuai dengan karakter saya?`;
+  const whatsappMessage = `Halo SunLune Parfumes! Saya tertarik untuk mengetahui lebih lanjut tentang koleksi parfum premium Anda. Bisakah Anda memberikan rekomendasi yang sesuai dengan karakter saya?`;
   const whatsappUrl = `https://wa.me/6281111111111?text=${encodeURIComponent(whatsappMessage)}`;
 
   return (
@@ -29,7 +29,7 @@ const CTA = () => {
             <h2>Siap Temukan Signature Scent yang Menggambarkan Dirimu?</h2>
             <p className="cta-description">
               Bingung memilih varian? Butuh saran personal? Atau ada pertanyaan
-              seputar SOLUNE? Tim kami siap membantumu menemukan aroma yang
+              seputar SunLune Parfumes? Tim kami siap membantumu menemukan aroma yang
               paling cocok dengan karakter dan momenmu. Jangan ragu untuk
               menghubungi kami.
             </p>

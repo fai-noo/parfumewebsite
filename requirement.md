@@ -1,6 +1,6 @@
 Spec Bisnis, Design, Teknis, Data
 
-Buatkan saya website berbasis ReactJs terbaru dengan vite versi javascript untuk brand parfume bernama "Sunlune" dimana dia menyediakan produk parfumes yang beda dari yang lain dan mempunyai karakter. Dalam website ini atau landing page ini gunakan copywriting yang baik sehingga bisa menarik konsumen dalam mengklik tombol beli.
+Buatkan saya website berbasis ReactJs terbaru dengan vite versi javascript untuk brand parfume bernama "SunLune" dimana dia menyediakan produk parfumes yang beda dari yang lain dan mempunyai karakter. Dalam website ini atau landing page ini gunakan copywriting yang baik sehingga bisa menarik konsumen dalam mengklik tombol beli.
 
 Dalam prinsipnya gunakan teknik AIDA.
 

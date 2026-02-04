@@ -13,13 +13,13 @@ const Why = () => {
       icon: faGem,
       title: "Kualitas Premium",
       description:
-        "Dengan perpaduan head, heart, dan base notes yang dipilih khusus, aroma SOLUNE berkembang seiring waktu, menceritakan kisah yang berbeda dari pagi hingga malam pada kulitmu.",
+        "Dengan perpaduan head, heart, dan base notes yang dipilih khusus, aroma SunLune berkembang seiring waktu, menceritakan kisah yang berbeda dari pagi hingga malam pada kulitmu.",
     },
     {
       icon: faHeart,
       title: "Aroma Berkarakter",
       description:
-        "Kami percaya wewangian adalah perpanjangan kepribadian. Setiap varian SOLUNE diciptakan dengan filosofi untuk mencerminkan karakter unik wanita modern, bukan sekadar tren sesaat.",
+        "Kami percaya wewangian adalah perpanjangan kepribadian. Setiap varian SunLune diciptakan dengan filosofi untuk mencerminkan karakter unik wanita modern, bukan sekadar tren sesaat.",
     },
     {
       icon: faCrown,
